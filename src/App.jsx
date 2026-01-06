@@ -1,4 +1,5 @@
 import React from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import TaskForm from './components/TaskForm.jsx';
 import TaskList from './components/TaskList.jsx';
 import FiltersBar from './components/FiltersBar.jsx';
@@ -31,6 +32,8 @@ function App() {
           <StatsDashboard />
         </section>
       </main>
+
+      <Analytics />
     </div>
   );
 }
